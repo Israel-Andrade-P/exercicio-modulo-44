@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: modulo-44
+  datasource:
+    username: root
+    password: cheese
+    url: jdbc:mysql://localhost:3306/module44
